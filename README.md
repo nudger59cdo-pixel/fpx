@@ -87,3 +87,5 @@ async def cmd_start(message: types.Message):
 ## Экосистема
 
 Вы можете использовать телеграм бот <a href="https://github.com/bymyforge/FunPayX">FunPayX</a> как оболочку над фреймворком с уже встроенными автоматизациями
+
+- [Real Python Support Desk](http://www.realpython.com/support)
